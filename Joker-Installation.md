@@ -9,6 +9,7 @@ Joker is uploaded to git as a standalone program with [main.cpp](https://github.
 Binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
 
 
+
 ### Compiling from source
 
 Joker can be compiled from source using cmake, download the latest code from the main [repo page](https://github.com/jnoxro/joker)
@@ -30,6 +31,8 @@ Once the required libs are installed, navigate to the Joker directory and type t
 This will produce a 'joker' executable within the Build folder.
 
 By default -O3 compiler optimizations are applied. 
+
+
 
 
 ## Use Joker in another C++ Project
