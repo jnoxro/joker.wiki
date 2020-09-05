@@ -20,8 +20,11 @@ During development, GraphicsMagick 1.3.35 was used so it is recommended this ver
 Once the required libs are installed, navigate to the Joker directory and type the following commands for the simplest install:
 
 `mkdir Build`
+
 `cd Build`
+
 `cmake ..`
+
 `make`
 
 This will produce a 'joker' executable within the Build folder.
