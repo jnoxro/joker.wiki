@@ -1,4 +1,4 @@
-[Wiki under development]
+[Wiki under construction: to be updated & improved]
 
 ## Joker OCR
 
