@@ -1,8 +1,6 @@
 [Wiki under construction: to be updated & improved]
 
-## Install as standalone program
-
-Joker is uploaded to git as a standalone program with [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) controlling user input and the various classes, allowing a user to train models and perform OCR on images.
+Joker is uploaded to git with the necessary source files to be compiled as a standalone program with [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) allowing for user control.
 
 ### Pre-compiled Binaries
 
@@ -13,6 +11,8 @@ Binaries for your system may be available on the [Releases](https://github.com/j
 ### Compiling from source
 
 Joker can be compiled from source using cmake, download the latest code from the main [repo page](https://github.com/jnoxro/joker)
+
+GraphicsMagick is required for compilation, along with its dependencies.
 
 During development, GraphicsMagick 1.3.35 was used so it is recommended this version or later is installed on the compiling system. Other than GraphicsMagick only standard C++ libraries are used, as such required/depending libs can be seen with the Linux command line using:
 
