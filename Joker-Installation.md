@@ -6,7 +6,7 @@ Joker is uploaded to git with the necessary source files to be compiled as a sta
 
 Binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
 
-Output from `readelf -d joker` for `alpha-v0.01` shows the following dependencies:
+Output from `readelf -d joker` for `alpha-v0.0` shows the following dependencies:
 
 ```
  0x0000000000000001 (NEEDED)             Shared library: [libjbig.so.0]
