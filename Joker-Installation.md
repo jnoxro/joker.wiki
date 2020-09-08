@@ -56,7 +56,7 @@ By default -O3 compiler optimizations are applied.
 
 As detailed above, other than the standard C++ libraries, only GraphicsMagick is used. 
 
-Add the Joker source files to your project. [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) provided in the Joker source files can show usage.
+Add the Joker source files to your project. [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) provided in the Joker source files can be used as an example of usage.
 
 Any program using GraphicsMagick must call in main:
 
@@ -65,3 +65,5 @@ Any program using GraphicsMagick must call in main:
 or 
 
 `InitializeMagick(*argv);`
+
+[GraphicsMagick](http://www.graphicsmagick.org/README.html#installation) 1.3.35 is currently being used in development
