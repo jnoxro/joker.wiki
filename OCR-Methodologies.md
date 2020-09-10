@@ -34,5 +34,3 @@ Pixel Averaging comes with some considerations as how to be properly trained and
 - **Unclean edges** May cause a change in score in some cases especially if many training images have unclean edges, this is shown with G/56.jpg in **image 1**. TO overcome this when training a model a user defined edge suppression size (pixels) can be used which will suppress the edges of training images.
 
 - **Character Orientations**. Multiple character orientations should not be trained as the same character. Instead these should be trained as separate characters (eg A, A1, A2, A3). This is due to the model being an average of the training data and it will come out close to a circle of pixels which appeared as data at different times.
-
-[to be completed]
