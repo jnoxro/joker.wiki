@@ -23,4 +23,14 @@ When an image is loaded to have OCR carried out, white pixels are set to 1, blac
 
 To determine the character in the loaded image a scoring system is used; the [frobenius inner product](https://en.wikipedia.org/wiki/Frobenius_inner_product) is found between the OCR target and each character in the model. The highest scoring inner product is deemed to be from the closest matching model character.
 
+### Considerations
+
+Pixel Averaging comes with some considerations as how to be properly trained and used.
+
+- **Pixel Locations** are an important part of how a score is calculated, as such training data and target images should have the characters in the same location, this can be achieved by cropping the training data and targets down as close to the character as possible, and ensuring the character alignment is always constant (eg: centre of image).
+
+- **Unclean edges** May cause a change in score in some cases especially if many training images have unclean edges, this is shown with G/56.jpg in **image 1**. TO overcome this when training a model a user defined edge suppression size (pixels) can be used which will suppress the edges of training images.
+
+- **Character Orientations**. Multiple character orientations should not be trained as the same character. Instead these should be trained as separate characters (eg A, A1, A2, A3). This is due to the model being an average of the training data and it will come out close to a circle of pixels which appeared as data at different times.
+
 [to be completed]
