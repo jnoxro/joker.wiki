@@ -23,6 +23,8 @@ When an image is loaded to have OCR carried out, white pixels are set to 1, blac
 
 To determine the character in the loaded image a scoring system is used; the [frobenius inner product](https://en.wikipedia.org/wiki/Frobenius_inner_product) is found between the OCR target and each character in the model. The highest scoring inner product is deemed to be from the closest matching model character.
 
+An increased negative scoring value in training will cause a greater reduction of score for areas in which the OCR target has character (areas with +1) but the model does not (negative scoring value). Areas where the OCR target has black (-1) and the model also does (value < negative scoring value) result in a score increase.
+
 ### Considerations
 
 Pixel Averaging comes with some considerations as how to be properly trained and used.
