@@ -1,3 +1,5 @@
+[Wiki under construction: to be updated & improved]
+
 The  current available training and OCR methodologies are listed below:
 
 * Pixel Averaging
