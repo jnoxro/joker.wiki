@@ -4,11 +4,11 @@ Joker is uploaded to git with the necessary source files to be compiled as a sta
 
 ### Pre-compiled Binaries
 
-Binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
+Although building Joker from source on your own system is recommended, pre-compiled binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
 
 Binaries are available for:
 
--**Ubuntu (20.04.1 LTS)**: Binary runs on a clean install of 20.04.1 LTS, other versions may require installation of dependencies.
+-**Ubuntu (20.04.1 LTS)**: Binary runs on a clean install of 20.04.1 LTS, other Ubuntu versions or Linux distros may require installation of dependencies to run.
 
 ### Compiling from source
 
