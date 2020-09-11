@@ -6,24 +6,9 @@ Joker is uploaded to git with the necessary source files to be compiled as a sta
 
 Binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
 
-Output from `readelf -d joker` for `alpha-v0.0` shows the following dependencies:
+Binaries are available for:
 
-```
- 0x0000000000000001 (NEEDED)             Shared library: [libjbig.so.0]
- 0x0000000000000001 (NEEDED)             Shared library: [libtiff.so.5]
- 0x0000000000000001 (NEEDED)             Shared library: [libfreetype.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libjpeg.so.8]
- 0x0000000000000001 (NEEDED)             Shared library: [libpng16.so.16]
- 0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]
- 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
- 0x0000000000000001 (NEEDED)             Shared library: [libgomp.so.1]
- 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
- 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
-```
+-**Ubuntu (20.04.1 LTS)**: Binary runs on a clean install of 20.04.1 LTS, other versions may require installation of dependencies.
 
 ### Compiling from source
 
