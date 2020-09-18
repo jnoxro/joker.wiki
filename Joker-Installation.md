@@ -46,7 +46,8 @@ GraphicsMagick libraries and header files will also be available, located within
 in your C++ project point you compiler and linker to the above directories and use the following within your code:
 
 `#include "joker.h"`
-'#include "Magick++.h"`
+
+`#include "Magick++.h"`
 
 The following line needs to be present within `int main` to initialise GraphicsMagick:
 
