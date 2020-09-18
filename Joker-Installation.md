@@ -6,13 +6,12 @@ Joker is uploaded to git with the necessary source files to be compiled as a sta
 
 Although building Joker from source on your own system is recommended, pre-compiled binaries for your system may be available on the [Releases](https://github.com/jnoxro/joker/releases) page. 
 
-Binaries are available for:
 
--**Ubuntu (20.04.1 LTS)**: Binary runs on a clean install of 20.04.1 LTS, other Ubuntu versions or Linux distros may require installation of dependencies to run.
+### Compiling from source 
 
-### Compiling from source - **not currently working in many cases graphicsmagick needs built in certain ways - working on it**
+Joker can be compiled from source using cmake, download the latest tagged code from the main [repo page](https://github.com/jnoxro/joker)
 
-Joker can be compiled from source using cmake, download the latest code from the main [repo page](https://github.com/jnoxro/joker)
+From within the joker project file, run the following commands in terminal:
 
 `mkdir Build`
 
@@ -20,27 +19,37 @@ Joker can be compiled from source using cmake, download the latest code from the
 
 `cmake ..`
 
+optional cmake -D flags:
+
+- GM_VERSION=x.x.x specify a specific version on GraphicsMagick to be downloaded (default is 1.3.35)
+- GM_SOURCE=x provide an alternative (relative) filepath to a GraphicsMagick archive which you have downlaoded elsewhere (default is /External/download/GraphicsMagick-${GM_VERSION}.tar.gz - where ${GM_VERSION} is the version above)
+
+eg: `cmake -DGM_VERSION=1.3.34 ..`
+
 `make`
 
-This will produce a 'joker' executable within the Build folder.
+This will produce a 'jk' executable within the Build folder which can be ran with `./jk` from within /Build.
 
-By default -O3 compiler optimizations are applied. 
+`make install` - this may require sudo
+
+This will install the joker libraries and executable to /usr/local. Joker can now be invoked with `jk` in terminal.
 
 
 
 
 ## Use Joker in another C++ Project
 
-As detailed above, other than the standard C++ libraries, only GraphicsMagick is used. 
+The above installation instructions will install the joker library and header files into /usr/local/lib and /usr/local/include/joker. 
 
-Add the Joker source files to your project. [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) provided in the Joker source files can be used as an example of usage.
+GraphicsMagick libraries and header files will also be available, located within the joker project files; /External/install/gm/usr/local/lib and /External/install/gm/usr/local/include/GraphicsMagick
 
-Any program using GraphicsMagick must call in main:
+in your C++ project point you compiler and linker to the above directories and use the following within your code:
+
+`#include "joker.h"`
+'#include "Magick++.h"`
+
+The following line needs to be present within `int main` to initialise GraphicsMagick:
 
 `InitializeMagick(NULL);`
-
-or 
-
-`InitializeMagick(*argv);`
 
 [GraphicsMagick](http://www.graphicsmagick.org/README.html#installation) 1.3.35 is currently being used in development
