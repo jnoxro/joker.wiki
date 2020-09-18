@@ -1,6 +1,6 @@
 [Wiki under construction: to be updated & improved]
 
-Joker is uploaded to git with the necessary source files to be compiled as a standalone program with [main.cpp](https://github.com/jnoxro/joker/blob/master/joker/src/main.cpp) allowing for user control.
+Joker is uploaded to git with the necessary source files to be compiled as a standalone program as well as a static library
 
 ### Pre-compiled Binaries
 
