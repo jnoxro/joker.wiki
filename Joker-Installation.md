@@ -55,9 +55,9 @@ The following line needs to be present within `int main` to initialise GraphicsM
 
 The following shared libraries will also need to be linked added (linker flags shown in brackets):
 
-- jpeg (-ljpeg)
-- m (-lm)
-- pthread (-lpthread)
-- gomp (-lgomp)
+- jpeg (`-ljpeg`)
+- m (`-lm`)
+- pthread (`-lpthread`)
+- gomp (`-lgomp`)
 
 [GraphicsMagick](http://www.graphicsmagick.org/README.html#installation) 1.3.35 is currently being used in development
