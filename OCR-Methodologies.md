@@ -14,7 +14,7 @@ Pixel averaging is a simple method. It looks at the training data provided for e
 
 In **image 1** it is highlighted for character B different values can be seen for pixels, depending on how often they contained information. These values are stored in the model as negatives. Pixels which never contained images are set to a user defined **negative value**, in **image 1** this is set to -1.
 
-![](https://github.com/jnoxro/joker/blob/master/joker/Docs/joker-pixelaverage.png)
+![](https://github.com/jnoxro/joker/blob/master/Docs/media/joker-pixelaverage.png)
 **[image 1] Pixel Averaging Overview**
 
 ### OCR
